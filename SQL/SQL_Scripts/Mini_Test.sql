@@ -1,0 +1,1 @@
+SELECT Title, Price, Rating, ReleaseDate, Notes FROM Games;
